@@ -1,6 +1,6 @@
 CREATE TABLE Payment (
-    Payment_ID INT PRIMARY KEY,
-    Booking_ID INT NOT NULL,
+    Payment_ID VARCHAR(10) PRIMARY KEY,
+    Booking_ID VARCHAR(10) NOT NULL,
     amount DECIMAL(10, 2) NOT NULL CHECK (amount >= 0),
     payment_date DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
     payment_method VARCHAR(50) NOT NULL,
