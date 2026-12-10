@@ -1,19 +1,19 @@
 CREATE TABLE Payment (
-    payment_id INT PRIMARY KEY,
-    booking_id INT NOT NULL,
+    Payment_ID INT PRIMARY KEY,
+    Booking_ID INT NOT NULL,
     amount DECIMAL(10, 2) NOT NULL CHECK (amount >= 0),
     payment_date DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
     payment_method VARCHAR(50) NOT NULL,
     payment_status VARCHAR(30) NOT NULL,
-    CONSTRAINT FK_Payment_Booking FOREIGN KEY (booking_id)
-        REFERENCES Booking(booking_ID)
+    CONSTRAINT FK_Payment_Booking FOREIGN KEY (Booking_ID)
+        REFERENCES Booking(Booking_ID)
 );
 
 
 
 
 
-INSERT INTO Payment (payment_id, booking_id, amount, payment_date, payment_method, payment_status)
+INSERT INTO Payment (Payment_ID, Booking_ID, amount, payment_date, payment_method, payment_status)
 VALUES
     ('P001', 'B001', 5700.00, '2025-02-04 12:49:00', 'Cash', 'Paid'),
 ('P002', 'B002', 4700.00, '2025-02-19 10:49:00', 'Visa', 'Paid'),
