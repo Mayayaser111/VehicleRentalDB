@@ -1,4 +1,3 @@
-
 CREATE TABLE Payment (
     payment_id INT PRIMARY KEY,
     booking_id INT NOT NULL,
@@ -9,6 +8,8 @@ CREATE TABLE Payment (
     CONSTRAINT FK_Payment_Booking FOREIGN KEY (booking_id)
         REFERENCES Booking(booking_ID)
 );
+
+
 
 
 
