@@ -1,14 +1,14 @@
 CREATE TABLE Review (
-    review_id    VARCHAR(10)  Primary Key  NOT NULL,
+    Review_ID    VARCHAR(10)  Primary Key  NOT NULL,
     user_id      VARCHAR(10)   NOT NULL,
     vehicle_id   VARCHAR(10)   NOT NULL,
     booking_id   VARCHAR(10)   NOT NULL,
     rating       INT           NOT NULL,
     comment      NVARCHAR(300) NULL,
     review_date  DATE          NOT NULL,
-    CONSTRAINT FK_Review_User     FOREIGN KEY (user_id)    REFERENCES [User](user_id),
-    CONSTRAINT FK_Review_Vehicle  FOREIGN KEY (vehicle_id) REFERENCES Vehicle(vehicle_ID),
-    CONSTRAINT FK_Review_Booking  FOREIGN KEY (booking_id) REFERENCES Booking(booking_id),
+    CONSTRAINT FK_Review_User     FOREIGN KEY (user_id)    REFERENCES [User](User_ID),
+    CONSTRAINT FK_Review_Vehicle  FOREIGN KEY (vehicle_id) REFERENCES Vehicle(Vehicle_ID),
+    CONSTRAINT FK_Review_Booking  FOREIGN KEY (booking_id) REFERENCES Booking(Booking_ID),
     CONSTRAINT UQ_Review_Booking  UNIQUE (booking_id),
     CONSTRAINT CK_Review_Rating   CHECK (rating BETWEEN 1 AND 5)
 );
@@ -17,7 +17,7 @@ CREATE TABLE Review (
 
 
 
-INSERT INTO Review (review_id, user_id, vehicle_id, booking_id, rating, comment, review_date)
+INSERT INTO Review (Review_ID, user_id, vehicle_id, booking_id, rating, comment, review_date)
 VALUES('R001', 'U022', 'V035', 'B001', 4, N'The car was new and the price was very reasonable.', '2025-02-12'),
 ('R002', 'U019', 'V022', 'B002', 4, N'Fast paperwork, done in half an hour.', '2025-02-26'),
 ('R003', 'U020', 'V023', 'B003', 2, N'Fast paperwork, done in half an hour.', '2025-03-19'),
