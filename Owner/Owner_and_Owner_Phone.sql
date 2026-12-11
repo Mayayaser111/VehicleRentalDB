@@ -6,7 +6,7 @@ Email VARCHAR(100) NOT NULL UNIQUE,
 City VARCHAR(20) NULL,
 Street VARCHAR(100) NULL,
 Building_No INT NULL,
-Password_Hash  VARCHAR(100)  NOT NULL,
+Password_Hash  VARCHAR(100)  NOT NULL
 );
 
 INSERT INTO Owner (Owner_ID,First_Name,Last_Name,Email,City,Street, Building_No,Password_Hash) VALUES 
